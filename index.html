@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نبوغ و هنر برنامه‌نویسی | Programming Artistry</title>
+    <meta name="description" content="نمایش نبوغ و هنر برنامه‌نویسی با افکت‌های بصری جذاب و تعاملی">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>Code Artistry</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">خانه</a></li>
+                <li><a href="#about" class="nav-link">درباره</a></li>
+                <li><a href="#skills" class="nav-link">مهارت‌ها</a></li>
+                <li><a href="#projects" class="nav-link">پروژه‌ها</a></li>
+                <li><a href="#contact" class="nav-link">تماس</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <canvas id="matrix-canvas"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="typing-text">نبوغ و هنر برنامه‌نویسی</span>
+                </h1>
+                <p class="hero-subtitle">
+                    جایی که کد تبدیل به هنر می‌شود و خلاقیت با منطق پیوند می‌خورد
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary code-runner">
+                        <i class="fas fa-play"></i>
+                        اجرای کد
+                    </button>
+                    <button class="btn-secondary portfolio-btn">
+                        <i class="fas fa-folder"></i>
+                        نمونه کارها
+                    </button>
+                </div>
+            </div>
+            <div class="code-editor-mockup">
+                <div class="editor-header">
+                    <div class="editor-buttons">
+                        <span class="btn red"></span>
+                        <span class="btn yellow"></span>
+                        <span class="btn green"></span>
+                    </div>
+                    <span class="editor-title">creative-mind.js</span>
+                </div>
+                <div class="editor-content">
+                    <pre id="code-display"><code class="language-javascript">// نبوغ در برنامه‌نویسی
+function createArt() {
+    const imagination = new Infinity();
+    const creativity = Math.pow(passion, dedication);
+    
+    while (learning) {
+        const solution = think() + code() + test();
+        if (solution.isBeautiful()) {
+            masterpiece.push(solution);
+        }
+    }
+    
+    return "هنر خلق شد ✨";
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-user-astronaut"></i>
+                درباره هنر برنامه‌نویسی
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>برنامه‌نویسی فراتر از نوشتن کد است. این هنر ترکیب خلاقیت، منطق و نوآوری برای خلق راه‌حل‌هایی است که زندگی را بهتر می‌کند.</p>
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="1000">0</div>
+                            <div class="stat-label">خط کد</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">پروژه</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="24">0</div>
+                            <div class="stat-label">ساعت کدنویسی</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-rain"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-magic"></i>
+                مهارت‌های تخصصی
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="javascript">
+                    <div class="skill-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-width="95"></div>
+                    </div>
+                    <p>زبان پویا و قدرتمند وب</p>
+                </div>
+                <div class="skill-card" data-skill="python">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-width="90"></div>
+                    </div>
+                    <p>هوش مصنوعی و علم داده</p>
+                </div>
+                <div class="skill-card" data-skill="react">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-width="88"></div>
+                    </div>
+                    <p>رابط کاربری مدرن</p>
+                </div>
+                <div class="skill-card" data-skill="nodejs">
+                    <div class="skill-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar" data-width="85"></div>
+                    </div>
+                    <p>برنامه‌نویسی سمت سرور</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-rocket"></i>
+                پروژه‌های خلاقانه
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI هنرمند</h3>
+                        <p>سیستم هوش مصنوعی که آثار هنری خلاق تولید می‌کند</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>GAN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>بازی واقعیت مجازی</h3>
+                        <p>تجربه‌ای نوآورانه در دنیای واقعیت مجازی</p>
+                        <div class="project-tech">
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>VR</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>اپلیکیشن هوشمند</h3>
+                        <p>رابط کاربری انقلابی با UX بی‌نظیر</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>TypeScript</span>
+                            <span>GraphQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Code Playground -->
+    <section class="playground">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-code"></i>
+                زمین بازی کد
+            </h2>
+            <div class="playground-container">
+                <div class="code-input">
+                    <textarea id="code-playground" placeholder="کد خود را اینجا بنویسید...">
+// مثال: انیمیشن پارتیکل
+for (let i = 0; i < 100; i++) {
+    createParticle({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        color: `hsl(${Math.random() * 360}, 70%, 60%)`
+    });
+}</textarea>
+                </div>
+                <div class="playground-output">
+                    <canvas id="playground-canvas"></canvas>
+                </div>
+            </div>
+            <button id="run-code" class="btn-primary">
+                <i class="fas fa-play"></i>
+                اجرای کد
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-envelope"></i>
+                ارتباط با ما
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@codeartistry.dev</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/codeartistry</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/codeartist</span>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="نام شما" required>
+                    <input type="email" placeholder="ایمیل شما" required>
+                    <textarea placeholder="پیام شما" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        ارسال پیام
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Code Artistry. ساخته شده با ❤️ و کد</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/animations.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
